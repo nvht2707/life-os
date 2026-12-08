@@ -1,0 +1,6 @@
+name = "life-os-extract"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+[vars]
+APP_ORIGIN = "https://nvht2707.github.io"
+GEMINI_MODEL = "REPLACE_WITH_AVAILABLE_MODEL"
